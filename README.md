@@ -2,7 +2,7 @@
 
 Análisis exploratorio en Python y tablero interactivo en Tableau Public sobre constancia de registro, distribución de actividad y ritmos semanales/horarios.
 
-![Dashboard Bellabeat](dashboard_bellabeat.png)
+![Dashboard Bellabeat](Dashboard_bellabeat.png)
 
 ## Hallazgos principales
 - Mayor constancia de registro se asocia con más pasos diarios (`9.002` en uso constante vs `6354` en uso moderado y `5.117` en uso bajo, este último con `n=1` sin registro de sueño).
