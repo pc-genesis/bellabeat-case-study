@@ -14,6 +14,7 @@ Conjunto de datos correspondiente al año 2016, con una muestra pequeña (`n=33`
 ## Recursos y enlaces
 - [Dashboard interactivo en Tableau Public](https://public.tableau.com/app/profile/pia.castro.galaz/viz/ProyectoBellabeat_17976347327760/Dashboard)
 - [Documento del proyecto (01_Caso_Bellabeat_Plan)](https://docs.google.com/document/d/1ckJRkp5TCV0hxthsvtEa3U9ObPb6Dq3eWv3s8FX5hrU/edit?usp=drivesdk)
+- [Cuaderno público del proyecto en Kaggle](https://www.kaggle.com/code/piacastrogalaz/estudio-de-caso-bellabeat-leaf)
 
 ## Datos y licencia
 - **Conjunto de datos:** *FitBit Fitness Tracker Data* (Mobius / Kaggle), disponible bajo dominio público (CC0). No contiene datos personales ni confidenciales.
